@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7f8">
+  <title>Some NBB left you flowers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="bouquet-panel" aria-label="A bouquet of three blooming lilies">
+      <button class="bouquet-button" id="replayBloom" type="button"
+        aria-label="Replay the flower blooming animation" title="Click the flowers to watch them bloom again">        <svg class="bouquet" id="bouquet" viewBox="0 0 520 520" role="img" aria-labelledby="flowerTitle flowerDesc">
+          <title id="flowerTitle">Three hand-drawn star lilies tied with a pink ribbon</title>
+          <desc id="flowerDesc">Three delicate lilies bloom from green stems. Click to replay the animation.</desc>
+          <defs>
+            <filter id="softInk" x="-15%" y="-15%" width="130%" height="130%">
+              <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="7" result="noise"/>
+              <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.1"/>
+            </filter>
+          </defs>
+          <g class="stems" fill="none" stroke="#4d9867" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw stem stem-left" d="M258 450 C246 370 205 291 173 222"/>
+            <path class="draw stem stem-mid" d="M260 450 C260 353 258 258 259 171"/>
+            <path class="draw stem stem-right" d="M263 450 C284 358 323 284 355 216"/>
+          </g>
+          <g class="leaves" fill="#73ad75" stroke="#43865d" stroke-width="2.2" stroke-linejoin="round">
+            <path class="leaf leaf-a" d="M233 359 C189 345 170 320 165 291 C200 298 226 322 233 359Z"/>
+            <path class="leaf leaf-b" d="M274 334 C312 311 339 306 367 313 C345 340 310 349 274 334Z"/>
+            <path class="leaf leaf-c" d="M245 281 C213 263 199 240 199 216 C229 229 247 251 245 281Z"/>
+            <path class="leaf leaf-d" d="M276 253 C307 232 325 209 327 184 C297 197 279 222 276 253Z"/>
+            <path class="leaf leaf-e" d="M249 395 C218 383 203 367 196 346 C224 353 244 371 249 395Z"/>
+            <path class="leaf leaf-f" d="M274 390 C305 369 324 366 346 372 C326 393 299 400 274 390Z"/>
+          </g>
+          <g class="flowers" stroke-linejoin="round" filter="url(#softInk)">
+            <g class="flower flower-left" transform="translate(174 190) rotate(-13)">
+              <path class="petal p1" d="M0 0 C-45 -30 -66 -86 -34 -112 C-9 -91 6 -48 0 0Z" fill="#fff9f3" stroke="#d98b6b" stroke-width="3"/>
+              <path class="petal p2" d="M0 0 C-63 -5 -103 -43 -89 -76 C-54 -73 -17 -39 0 0Z" fill="#fffaf4" stroke="#d88b70" stroke-width="3"/>
+              <path class="petal p3" d="M0 0 C-26 -55 -18 -111 16 -123 C35 -91 27 -39 0 0Z" fill="#fff9f3" stroke="#d98b6b" stroke-width="3"/>
+              <path class="petal p4" d="M0 0 C27 -58 68 -89 94 -66 C83 -29 38 -5 0 0Z" fill="#fffaf4" stroke="#d88b70" stroke-width="3"/>
+              <path class="petal p5" d="M0 0 C40 -8 88 5 92 40 C55 51 15 29 0 0Z" fill="#fff9f3" stroke="#d98b6b" stroke-width="3"/>
+              <g class="veins" fill="none" stroke="#e5a07b" stroke-width="1.5">
+                <path d="M0 0 Q-28 -57 -34 -108 M0 0 Q-53 -34 -88 -74 M0 0 Q4 -67 16 -119 M0 0 Q46 -49 91 -65 M0 0 Q49 7 91 39"/>
+              </g>
+              <g class="stamens" stroke="#bd7651" stroke-width="2" fill="none"><path d="M0 0 L-8 -39 M0 0 L8 -44 M0 0 L-20 -33 M0 0 L19 -34"/><g fill="#d18a4f"><ellipse cx="-8" cy="-39" rx="4" ry="7"/><ellipse cx="8" cy="-44" rx="4" ry="7"/><ellipse cx="-20" cy="-33" rx="4" ry="7"/><ellipse cx="19" cy="-34" rx="4" ry="7"/></g></g>
+            </g>
+            <g class="flower flower-center" transform="translate(260 177) rotate(2) scale(1.08)">
+              <path class="petal p1" d="M0 0 C-40 -36 -52 -91 -18 -117 C5 -91 12 -45 0 0Z" fill="#fff9f3" stroke="#d98b6b" stroke-width="3"/>
+              <path class="petal p2" d="M0 0 C-60 -17 -90 -61 -67 -91 C-35 -78 -8 -39 0 0Z" fill="#fffaf4" stroke="#d88b70" stroke-width="3"/>
+              <path class="petal p3" d="M0 0 C-13 -62 9 -111 43 -113 C54 -77 31 -32 0 0Z" fill="#fff9f3" stroke="#d98b6b" stroke-width="3"/>
+              <path class="petal p4" d="M0 0 C33 -54 80 -73 100 -44 C81 -12 38 4 0 0Z" fill="#fffaf4" stroke="#d88b70" stroke-width="3"/>
+              <path class="petal p5" d="M0 0 C45 1 83 27 72 61 C35 65 4 33 0 0Z" fill="#fff9f3" stroke="#d98b6b" stroke-width="3"/>
+              <g class="veins" fill="none" stroke="#e5a07b" stroke-width="1.5"><path d="M0 0 Q-27 -65 -18 -113 M0 0 Q-40 -53 -66 -89 M0 0 Q15 -66 43 -110 M0 0 Q53 -49 98 -44 M0 0 Q47 18 72 60"/></g>
+              <g class="stamens" stroke="#bd7651" stroke-width="2" fill="none"><path d="M0 0 L-8 -43 M0 0 L8 -46 M0 0 L-20 -36 M0 0 L20 -35"/><g fill="#d18a4f"><ellipse cx="-8" cy="-43" rx="4" ry="7"/><ellipse cx="8" cy="-46" rx="4" ry="7"/><ellipse cx="-20" cy="-36" rx="4" ry="7"/><ellipse cx="20" cy="-35" rx="4" ry="7"/></g></g>
+            </g>
+            <g class="flower flower-right" transform="translate(355 191) rotate(15)">
+              <path class="petal p1" d="M0 0 C-44 -35 -59 -87 -27 -111 C-5 -87 8 -43 0 0Z" fill="#fff9f3" stroke="#d98b6b" stroke-width="3"/>
+              <path class="petal p2" d="M0 0 C-62 -13 -94 -52 -75 -83 C-41 -75 -10 -39 0 0Z" fill="#fffaf4" stroke="#d88b70" stroke-width="3"/>
+              <path class="petal p3" d="M0 0 C-19 -61 0 -110 34 -117 C49 -81 27 -34 0 0Z" fill="#fff9f3" stroke="#d98b6b" stroke-width="3"/>
+              <path class="petal p4" d="M0 0 C31 -56 77 -83 101 -57 C86 -21 40 -2 0 0Z" fill="#fffaf4" stroke="#d88b70" stroke-width="3"/>
+              <path class="petal p5" d="M0 0 C45 -1 88 22 81 57 C43 65 7 33 0 0Z" fill="#fff9f3" stroke="#d98b6b" stroke-width="3"/>
+              <g class="veins" fill="none" stroke="#e5a07b" stroke-width="1.5"><path d="M0 0 Q-30 -60 -27 -108 M0 0 Q-49 -43 -74 -81 M0 0 Q2 -65 34 -114 M0 0 Q54 -49 100 -57 M0 0 Q50 12 80 56"/></g>
+              <g class="stamens" stroke="#bd7651" stroke-width="2" fill="none"><path d="M0 0 L-8 -42 M0 0 L8 -45 M0 0 L-20 -34 M0 0 L20 -34"/><g fill="#d18a4f"><ellipse cx="-8" cy="-42" rx="4" ry="7"/><ellipse cx="8" cy="-45" rx="4" ry="7"/><ellipse cx="-20" cy="-34" rx="4" ry="7"/><ellipse cx="20" cy="-34" rx="4" ry="7"/></g></g>
+            </g>
+          </g>
+          <g class="ribbon" stroke="#b84f73" stroke-width="3" stroke-linejoin="round">
+            <path d="M244 399 C224 380 219 389 226 407 C234 425 250 416 260 407 C273 423 293 419 294 401 C296 385 279 388 260 402Z" fill="#d76b91"/>
+            <path d="M254 408 C246 435 239 454 226 470 C246 462 258 441 260 410Z" fill="#d76b91"/>
+            <path d="M265 408 C277 430 291 448 304 455 C294 433 280 417 265 405Z" fill="#d76b91"/>
+            <path d="M256 399 Q260 392 267 400 Q270 409 260 412 Q251 409 256 399Z" fill="#bd5279"/>
+          </g>
+        </svg>
+        <span class="tap-hint">tap the flowers to watch them bloom again</span>
+      </button>
+    </section>
+
+    <section class="letter-section">
+      <h1>Some NBB you flowers</h1>
+      <article class="letter-card">
+        <p class="greeting">Dear PRINCESS,</p>
+        <p class="message">happy letter writing day suusuu! we fight a lot tbh, but i love how we always get back together no matter what. others might say sushma is mine, but u r still mine frvr. I LUUBBBUUUU SAAUURR MUUCCCHHH, now stop acting like u don't care,childu.</p>
+        <p class="signature">from YOUR TROUBLEMAKER</p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span>Made with love by</span>
+      <strong>ofc me, no one else would.</strong>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

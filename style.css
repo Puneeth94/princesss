@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+:root{--pink:#d05d88;--ink:#29352f;--paper:#fff}
+html,body{margin:0;min-height:100%;background:#fff8f9;color:var(--ink)}
+body{font-family:"Patrick Hand","Comic Sans MS",cursive}
+.page{min-height:100vh;max-width:1600px;margin:0 auto;padding:42px 4.9vw 35px;display:grid;grid-template-columns:minmax(360px,.92fr) minmax(480px,1.22fr);grid-template-rows:auto 1fr auto;column-gap:12.5vw;row-gap:0;align-items:start;background:linear-gradient(115deg,#fff8f9 0%,#fffafa 58%,#fff 100%)}
+.bouquet-panel{padding-top:20px}
+.bouquet-button{width:100%;max-width:560px;aspect-ratio:1/1;border:1px solid #eadfe2;border-radius:34px;background:rgba(255,250,251,.72);display:flex;align-items:center;justify-content:center;position:relative;cursor:pointer;padding:4%;box-shadow:0 1px 2px rgba(80,40,55,.025);-webkit-tap-highlight-color:transparent}
+.bouquet-button:focus-visible{outline:3px solid #d36a91;outline-offset:5px}
+.bouquet{width:100%;height:100%;overflow:visible}
+.tap-hint{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#a18d94;font:14px Arial,sans-serif;opacity:0;transition:opacity .25s}
+.bouquet-button:hover .tap-hint,.bouquet-button:focus-visible .tap-hint{opacity:1}
+.letter-section{padding-top:0;min-width:0}
+h1{font-family:"Caveat","Segoe Print",cursive;color:var(--pink);font-weight:500;font-size:clamp(42px,4.25vw,65px);line-height:1.08;text-align:center;margin:0 0 20px;white-space:nowrap}
+.letter-card{background:#fff;border:1px solid #e9e4e5;border-radius:10px;padding:28px 34px 24px;box-shadow:0 13px 22px rgba(68,48,55,.055);transform:rotate(-.5deg);font-family:"Caveat","Segoe Print",cursive}
+.greeting,.message{font-size:clamp(25px,2.4vw,36px);line-height:1.25;margin:0 0 10px}
+.message{margin-bottom:12px}
+.signature{text-align:right;color:#828b85;font-size:clamp(23px,2.2vw,33px);margin:0;line-height:1.2}
+.footer{grid-column:1/-1;text-align:center;display:flex;flex-direction:column;gap:5px;margin-top:56px;font:20px Arial,sans-serif;color:#89908c}
+.footer strong{font-size:21px;color:#303a35;font-weight:700}
+.draw{stroke-dasharray:520;stroke-dashoffset:520}
+.leaf{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.15)}
+.petal{opacity:0;transform-box:fill-box;transform-origin:50% 100%;transform:scale(.08) rotate(-10deg)}
+.veins,.stamens{opacity:0}
+.ribbon{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.2)}
+.bouquet.is-blooming .stem{animation:drawStem 1.15s ease forwards}
+.bouquet.is-blooming .stem-mid{animation-delay:.1s}
+.bouquet.is-blooming .stem-right{animation-delay:.2s}
+.bouquet.is-blooming .leaf{animation:leafOpen .55s cubic-bezier(.2,.8,.25,1) forwards}
+.bouquet.is-blooming .leaf-a{animation-delay:.65s}.bouquet.is-blooming .leaf-b{animation-delay:.75s}
+.bouquet.is-blooming .leaf-c{animation-delay:.85s}.bouquet.is-blooming .leaf-d{animation-delay:.95s}
+.bouquet.is-blooming .leaf-e{animation-delay:1.05s}.bouquet.is-blooming .leaf-f{animation-delay:1.15s}
+.bouquet.is-blooming .petal{animation:petalBloom .75s cubic-bezier(.16,.8,.25,1) forwards}
+.bouquet.is-blooming .flower-left .p1{animation-delay:1.05s}.bouquet.is-blooming .flower-left .p2{animation-delay:1.16s}.bouquet.is-blooming .flower-left .p3{animation-delay:1.27s}.bouquet.is-blooming .flower-left .p4{animation-delay:1.38s}.bouquet.is-blooming .flower-left .p5{animation-delay:1.49s}
+.bouquet.is-blooming .flower-center .p1{animation-delay:1.25s}.bouquet.is-blooming .flower-center .p2{animation-delay:1.36s}.bouquet.is-blooming .flower-center .p3{animation-delay:1.47s}.bouquet.is-blooming .flower-center .p4{animation-delay:1.58s}.bouquet.is-blooming .flower-center .p5{animation-delay:1.69s}
+.bouquet.is-blooming .flower-right .p1{animation-delay:1.45s}.bouquet.is-blooming .flower-right .p2{animation-delay:1.56s}.bouquet.is-blooming .flower-right .p3{animation-delay:1.67s}.bouquet.is-blooming .flower-right .p4{animation-delay:1.78s}.bouquet.is-blooming .flower-right .p5{animation-delay:1.89s}
+.bouquet.is-blooming .veins{animation:inkIn .4s ease 2s forwards}
+.bouquet.is-blooming .stamens{animation:inkIn .45s ease 2.05s forwards}
+.bouquet.is-blooming .ribbon{animation:ribbonIn .55s ease 1.35s forwards}
+@keyframes drawStem{to{stroke-dashoffset:0}}
+@keyframes leafOpen{to{opacity:1;transform:scale(1)}}
+@keyframes petalBloom{to{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes inkIn{to{opacity:1}}
+@keyframes ribbonIn{to{opacity:1;transform:scale(1)}}
+@keyframes flowerSway{0%,100%{transform:rotate(0)}35%{transform:rotate(2deg)}70%{transform:rotate(-1deg)}}
+@media(max-width:900px){.page{padding:28px 5vw 28px;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;gap:28px}.bouquet-panel{padding:0;display:flex;justify-content:center}.bouquet-button{max-width:480px}.letter-section{max-width:680px;width:100%;margin:0 auto}h1{white-space:normal;margin-bottom:15px}.footer{margin-top:8px}}
+@media(max-width:520px){.page{padding:18px 16px 25px;gap:22px}.bouquet-button{border-radius:25px;padding:3%;max-width:390px}.letter-card{padding:21px 22px 18px}.greeting,.message{font-size:27px}.signature{font-size:25px}.footer{font-size:17px}.footer strong{font-size:18px}h1{font-size:43px}}
+@media(prefers-reduced-motion:reduce){.bouquet.is-blooming .stem,.bouquet.is-blooming .leaf,.bouquet.is-blooming .flower,.bouquet.is-blooming .petal,.bouquet.is-blooming .veins,.bouquet.is-blooming .stamens,.bouquet.is-blooming .ribbon{animation-duration:.01ms!important;animation-delay:0ms!important}}

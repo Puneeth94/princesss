@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: someone-left-you-flowers
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
